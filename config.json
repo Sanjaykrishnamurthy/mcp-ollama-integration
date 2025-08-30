@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "weather-server": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {},
+      "description": "A simple weather information server"
+    }
+  }
+}
